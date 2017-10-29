@@ -78,12 +78,12 @@ int ans = (condition)? 1 : 0; // 1
 
 | x | print x | print x%p |
 | --- | --- | --- |
-| &a | 0x1.ff884ff335900p+1020 | ffbff884 |
-| &a+1 | 0x1.ff888ff335900p+1020 | ffbff888 |
+| `&a` | `0x1.ff884ff335900p+1020` | `ffbff884` |
+| `&a+1` | `0x1.ff888ff335900p+1020` | `ffbff888` |
 
 `double a = 1;`
 
 | x | print x | print x%p |
 | --- | --- | --- |
-| &a | 0x1.ff7d0ff335900p+1020 | ffbff7d0 |
-| &a+1 | 0x1.ff7d8ff335900p+1020 | ffbff7d8 |
+| `&a` | `0x1.ff7d0ff335900p+1020` | `ffbff7d0` |
+| `&a+1` | `0x1.ff7d8ff335900p+1020` | `ffbff7d8` |
