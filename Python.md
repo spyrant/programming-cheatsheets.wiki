@@ -283,12 +283,13 @@ classy = MyClass(attr1, attr2, attr3) # instantiating myClass
 __repr__(self)  
   return "(%d, %d, %d)" % (self.x, self.y, self.z)
 
-# main method
-  def main():
-    # display some lines
+# main method (note it sits outside of class)
+def main():
+  # instantiates class to do something with it
 
-  if __name__ == "__main__":
-    main()
+# checks if this code is imported as a module and if so, runs main function automatically
+if __name__ == "__main__":
+  main()
 ```
 
 ## Enum
