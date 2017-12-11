@@ -286,7 +286,9 @@ __repr__(self)
 # main method
   def main():
     # display some lines
-  if __name__ == "__main__": main()
+
+  if __name__ == "__main__":
+    main()
 ```
 
 ## Enum
@@ -311,9 +313,11 @@ aFile.read()                    # read entire file
 aFile.readline()                # read a line (progressive after each call)
 aFille.close()
 aFile.closed == True            # test if a file is closed
-  
+
+aFile = open("input.txt", "r")  
 for line in aFile:
-   
+   if line.strip():
+     # do something with line
 """
 Automatically closing our files:
   file objects contain a special pair of built-in methods: __enter__() and __exit__()
