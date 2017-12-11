@@ -287,7 +287,7 @@ __repr__(self)
 def main():
   # instantiates class to do something with it
 
-# checks if this code is imported as a module and if so, runs main function automatically
+# checks if this code is being imported as a module and if so, runs main function automatically
 if __name__ == "__main__":
   main()
 ```
